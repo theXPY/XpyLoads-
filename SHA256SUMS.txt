@@ -1,0 +1,2 @@
+a88ce18d8886051ef9344b8da3214b2fd352fa4ec58827c0f8251928db86ac36 *release/github-upload/Xpyloads-Setup-1.0.0.exe
+b483e60bd2ddee509ee764b60e7bc2b632c938006b540900fe348e1838ba354c *release/github-upload/Xpyloads-1.0.0-full.7z
